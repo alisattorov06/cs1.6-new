@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/release-1.6.3-111111?style=flat-square" alt="Release 1.6.3">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-111111?style=flat-square" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/Linux-amd64%20.deb-111111?style=flat-square" alt="Linux amd64 .deb">
+  <img src="https://img.shields.io/badge/Android-arm64%20.apk-111111?style=flat-square" alt="Android arm64 .apk">
   <img src="https://img.shields.io/badge/Wine-not%20needed-111111?style=flat-square" alt="Wine not needed">
 </p>
 
@@ -17,12 +18,13 @@
 
 <p align="center">
   <strong>CS2 damage &middot; CS2 movement &middot; smarter bots &middot; new menu</strong><br>
-  <sub>One installer for Windows, one for Linux. <a href="README.uz.md">O'zbekcha</a></sub>
+  <sub>For Windows, Linux and Android. <a href="README.uz.md">O'zbekcha</a></sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/alisattorov06/cs1.6-new/releases/download/v1.6.3/counter-strike-cs2_1.6.3_windows_setup.exe"><img src="assets/download-windows.svg" width="320" alt="Download for Windows"></a>
   <a href="https://github.com/alisattorov06/cs1.6-new/releases/download/v1.6.3/counter-strike-cs2_1.6.3_amd64.deb"><img src="assets/download-linux.svg" width="320" alt="Download for Linux"></a>
+  <a href="https://github.com/alisattorov06/cs1.6-new/releases/download/v1.6.3/counter-strike-cs2_1.6.3_android_arm64.apk"><img src="assets/download-android.svg" width="320" alt="Download for Android"></a>
 </p>
 
 ---
@@ -41,7 +43,27 @@ Take the file for your system from the buttons above or from [Releases](https://
 sudo apt install ./counter-strike-cs2_1.6.3_amd64.deb
 ```
 
-Then open **Counter-Strike 1.6 (CS2)** from the applications menu. Compare your download with [`SHA256SUMS`](SHA256SUMS) if you want to be sure.
+Then open **Counter-Strike 1.6 (CS2)** from the applications menu.
+
+**Android (64-bit phones):** open `counter-strike-cs2_1.6.3_android_arm64.apk` on the phone and allow the installation from this source. The first start unpacks the game, so keep about 1.5 GB free. Play Protect may warn: the file is not from Google Play. If you had the test version, remove it: this is a separate app.
+
+Compare your download with [`SHA256SUMS`](SHA256SUMS) if you want to be sure.
+
+## On the phone
+
+<p align="center">
+  <img src="assets/phone.jpg" width="880" alt="de_dust2 on a phone: stick on the left, fire button on the right, weapons in boxes at the bottom">
+</p>
+
+- **Weapons in boxes:** tap the picture of a rifle, pistol, knife or grenade to take it.
+- **Your own layout:** move every button, change its size and opacity, hide what you do not need. Open it with the pencil in the game or with *Настройка кнопок* in the menu.
+- **Two or four fingers:** two ready layouts, each keeps its own changes.
+- **Microphone:** off until you press its button.
+- **All 29 maps**, bots included, no internet needed. The menu is in Russian.
+
+<p align="center">
+  <img src="assets/phone-buttons.jpg" width="880" alt="Button editor: size and opacity sliders, arrows, hide, reset, cancel and save">
+</p>
 
 ## Numbers
 
@@ -56,6 +78,8 @@ Bots fired, the game logged every hit, and a script compared each one with CS2's
 | Jump height (CS2: 57 units) | 54.2 | 57.0 |
 
 On Linux the Scout never landed a hit in the test, so its damage is not confirmed there.
+
+The Android version uses the same physics code as Linux. This comparison was not repeated on a phone.
 
 ## What changed
 
@@ -86,16 +110,16 @@ On Linux, sniper rifles have a crosshair without the scope. On Windows, the AWP 
   <img src="assets/nuke.jpg" width="436" alt="de_nuke with an M4A1">
 </p>
 
-29 maps, all with bot navigation. Screenshots are from the Linux version.
+29 maps, all with bot navigation. These screenshots are from the Linux version.
 
-## Windows and Linux
+## Three versions
 
-| | Windows | Linux |
-|---|---|---|
-| Engine | original | Xash3D FWGS, native 64-bit |
-| CS2 physics | game DLL + AMX Mod X plugin | built into the game |
-| AMX Mod X plugins | yes | no |
-| Your settings | game folder | `~/.local/share/counter-strike-cs2` |
+| | Windows | Linux | Android |
+|---|---|---|---|
+| Engine | original | Xash3D FWGS, native 64-bit | Xash3D FWGS, arm64 |
+| CS2 physics | game DLL + AMX Mod X plugin | built into the game | built into the game |
+| AMX Mod X plugins | yes | no | no |
+| Your settings | game folder | `~/.local/share/counter-strike-cs2` | inside the app, kept on update |
 
 ## FAQ
 
@@ -106,10 +130,10 @@ No. The Linux version is a normal Linux program.
 On Windows that is the amount before you pick a team. It changes when the round starts.
 
 **How do I remove it?**
-Windows: *Settings → Apps*. Linux: `sudo apt remove counter-strike-cs2`.
+Windows: *Settings → Apps*. Linux: `sudo apt remove counter-strike-cs2`. Android: like any app, your button layout goes with it.
 
 ## Rights
 
-Counter-Strike, its maps, models and sounds belong to Valve. The installers contain them, so this repository is **private and for personal use only**. Do not make it public and do not pass the installers on.
+Counter-Strike, its maps, models and sounds belong to Valve. The installers contain them, so they are **for personal use only**. Do not pass them on.
 
-The Linux version is built on [Xash3D FWGS](https://github.com/FWGS/xash3d-fwgs), [cs16-client](https://github.com/Velaron/cs16-client) and [ReGameDLL_CS](https://github.com/Vladislav4KZ/ReGameDLL_CS). Not affiliated with Valve.
+The Linux and Android versions are built on [Xash3D FWGS](https://github.com/FWGS/xash3d-fwgs), [cs16-client](https://github.com/Velaron/cs16-client) and [ReGameDLL_CS](https://github.com/Vladislav4KZ/ReGameDLL_CS). Phone icons: [MingCute](https://www.mingcute.com) and Material Design Icons (Apache 2.0), [game-icons.net](https://game-icons.net) (CC BY 3.0). Not affiliated with Valve.

@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://github.com/alisattorov06/cs1.6-new/releases/download/v1.6.3/counter-strike-cs2_1.6.3_windows_setup.exe"><img src="assets/download-windows.svg" width="320" alt="Windows uchun yuklab olish"></a>
   <a href="https://github.com/alisattorov06/cs1.6-new/releases/download/v1.6.3/counter-strike-cs2_1.6.3_amd64.deb"><img src="assets/download-linux.svg" width="320" alt="Linux uchun yuklab olish"></a>
+  <a href="https://github.com/alisattorov06/cs1.6-new/releases/download/v1.6.3/counter-strike-cs2_1.6.3_android_arm64.apk"><img src="assets/download-android.svg" width="320" alt="Android uchun yuklab olish"></a>
 </p>
 
 ## O'rnatish
@@ -26,6 +27,24 @@ sudo apt install ./counter-strike-cs2_1.6.3_amd64.deb
 ```
 
 Keyin dasturlar menyusidan **Counter-Strike 1.6 (CS2)** ni oching.
+
+**Android (64 bitli telefonlar):** `counter-strike-cs2_1.6.3_android_arm64.apk` ni telefonda oching va shu manbadan o'rnatishga ruxsat bering. Birinchi ochilishda o'yin fayllari ochiladi, shuning uchun 1.5 GB atrofida bo'sh joy kerak. Fayl Google Play'dan emas, shuning uchun Play Protect ogohlantirishi mumkin. Sinov versiyasi o'rnatilgan bo'lsa, uni o'chiring: bu alohida dastur.
+
+## Telefonda
+
+<p align="center">
+  <img src="assets/phone.jpg" width="880" alt="Telefonda de_dust2: chapda harakat, o'ngda otish tugmasi, pastda qurollar">
+</p>
+
+- **Qurollar katakchalarda:** kerakli qurol yoki granata rasmini bossangiz, qo'lga olinadi.
+- **O'z joylashuvingiz:** har bir tugmani suring, o'lchami va tiniqligini o'zgartiring, keraksizini yashiring. O'yinda qalam belgisi, menyuda *Настройка кнопок*.
+- **2 yoki 4 barmoq:** ikkita tayyor joylashuv, har biri o'z o'zgarishlarini saqlaydi.
+- **Mikrofon:** tugmasi bosilmaguncha o'chiq turadi.
+- **29 ta xarita**, botlar bilan, internet kerak emas.
+
+<p align="center">
+  <img src="assets/phone-buttons.jpg" width="880" alt="Tugmalarni sozlash oynasi">
+</p>
 
 ## Nima o'zgargan
 
@@ -50,8 +69,8 @@ Keyin dasturlar menyusidan **Counter-Strike 1.6 (CS2)** ni oching.
 | Hisobga yaroqsiz | – | 1 |
 | Sakrash (CS2: 57 birlik) | 54.2 | 57.0 |
 
-Linuxda Scout zarari tasdiqlanmagan: sinovda birorta ham tegmadi.
+Linuxda Scout zarari tasdiqlanmagan: sinovda birorta ham tegmadi. Android versiyasi Linuxdagi fizika kodini ishlatadi, bu solishtirish telefonda takrorlanmagan.
 
 ## Huquqlar
 
-Counter-Strike, uning xaritalari, modellari va ovozlari Valve'ga tegishli. Ular installerlar ichida bor, shuning uchun bu repo **private va faqat shaxsiy foydalanish uchun**. Uni ochiq qilmang va installerlarni tarqatmang.
+Counter-Strike, uning xaritalari, modellari va ovozlari Valve'ga tegishli. Ular installerlar ichida bor, shuning uchun ular **faqat shaxsiy foydalanish uchun**. Installerlarni tarqatmang.
